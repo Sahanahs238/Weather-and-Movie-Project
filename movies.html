@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Movie Search App</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="movies.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <a class="back" href="index.html">← Home</a>
+    <h1>Movie Search App</h1>
+    <p>Find movies and view their details</p>
+  </header>
+  <main class="app wide">
+    <form id="movieForm" class="search">
+      <input id="movieInput" type="text" placeholder="Enter movie name" required>
+      <button type="submit">Search</button>
+    </form>
+    <p id="movieMessage" class="message">Search for a movie to get started.</p>
+    <div id="movieResults" class="movie-grid"></div>
+    <p class="small-note">This app uses the OMDb API. Add your free API key in movies.js.</p>
+  </main>
+  <footer>Movie information: OMDb API</footer>
+</body>
+</html>
